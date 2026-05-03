@@ -1,0 +1,72 @@
+{
+  "guidelines": {
+    "form6": {
+      "title": "Voter Registration (Form 6)",
+      "description": "Form 6 is used for first-time voters or voters moving to a new constituency.",
+      "documents_required": [
+        "Passport size photograph",
+        "Proof of Age (Birth certificate, PAN, Aadhaar, etc.)",
+        "Proof of Residence (Passport, Utility bill, Rent agreement, etc.)"
+      ],
+      "process": "Submit online via the Voter Helpline App or the National Voters' Service Portal (NVSP)."
+    },
+    "verification": {
+      "title": "Voter Verification",
+      "description": "Ensure your name is on the Electoral Roll before polling day.",
+      "methods": [
+        "Voter Helpline App (Search by Details / EPIC / Barcode)",
+        "Electoral Search Portal (electoralsearch.eci.gov.in)",
+        "SMS (EPIC <Space> EPIC No to 1950)"
+      ]
+    },
+    "polling_day": {
+      "title": "Polling Day Rules",
+      "valid_ids": [
+        "EPIC (Voter ID Card)",
+        "Aadhaar Card",
+        "MGNREGA Job Card",
+        "Passbooks with photograph issued by Bank/Post Office",
+        "Health Insurance Smart Card",
+        "Driving License",
+        "PAN Card",
+        "Smart Card issued by RGI under NPR",
+        "Indian Passport",
+        "Pension document with photograph",
+        "Service Identity Cards with photograph",
+        "Official identity cards issued to MPs/MLAs/MLCs",
+        "Unique Disability ID (UDID) Card"
+      ],
+      "evm_vvpat": {
+        "title": "EVM & VVPAT Verification",
+        "process": "After pressing the button for your candidate on the EVM, the VVPAT machine will print a slip.",
+        "rule": "The slip will be visible behind the glass window for exactly 7 seconds before falling into the sealed drop box."
+      }
+    }
+  },
+  "myths": [
+    {
+      "myth": "I can vote with just a voter slip from the local party worker.",
+      "fact": "A voter slip is ONLY for locating your polling booth. You MUST carry one of the 12 approved ID documents (like Aadhaar, EPIC, PAN, etc.) to cast your vote."
+    },
+    {
+      "myth": "If I press the NOTA button, it will cancel out the leading candidate.",
+      "fact": "NOTA (None of the Above) does not invalidate an election, even if it gets the highest votes. The candidate with the most valid votes wins."
+    },
+    {
+      "myth": "I don't need to register if I already have an Aadhaar card.",
+      "fact": "Aadhaar is an ID proof, but you MUST separately register via Form 6 to be on the Electoral Roll to be eligible to vote."
+    }
+  ],
+  "updates": [
+    {
+      "date": "May 3, 2026",
+      "title": "ECI Advisory on Synthetic Media",
+      "content": "All AI-generated educational content must be explicitly labeled as 'AI-Generated' to prevent misinformation."
+    },
+    {
+      "date": "May 2, 2026",
+      "title": "Phase 3 Polling Preparations",
+      "content": "Polling personnel dispatched to booths. EVM mock polls scheduled for 6:00 AM on voting day."
+    }
+  ]
+}

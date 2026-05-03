@@ -134,6 +134,8 @@ async def chat_endpoint(request: ChatRequest):
         response = "VVPAT stands for Voter Verifiable Paper Audit Trail. After you press the button on the EVM, a printed slip will be visible behind a glass window for exactly 7 seconds before it falls into a sealed box. This allows you to verify your vote."
     elif "id" in user_message or "document" in user_message or "carry" in user_message:
         response = "You must carry a valid ID to the polling booth. The most common is the EPIC (Voter ID Card), but you can also use Aadhaar, PAN card, Driving License, or a Passport. A simple voter slip is NOT enough."
+    elif "polling" in user_message or "pooling" in user_message or "rule" in user_message:
+        response = "On polling day, you must carry a valid ID (EPIC, Aadhaar, PAN, etc.) to the booth. Once you vote, remember the 7-second rule: check the VVPAT window to verify your printed slip before it drops into the sealed box."
     elif "nota" in user_message:
         response = "NOTA means 'None of the Above'. You can press this if you don't want to vote for any of the listed candidates. However, it does not invalidate the election; the candidate with the highest valid votes still wins."
     elif "kyc" in user_message or "candidate" in user_message:
